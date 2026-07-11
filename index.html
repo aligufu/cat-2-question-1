@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wakulima Farm Tools Ltd.</title>
+    <style>
+        /* minimal styling to center main heading and content readability */
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: #f8faf6;
+            margin: 0;
+            padding: 2rem 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .page {
+            max-width: 920px;
+            width: 100%;
+            background: white;
+            padding: 2rem 2.5rem 2.5rem 2.5rem;
+            border-radius: 28px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            text-align: center;
+            font-weight: 600;
+            font-size: 2.2rem;
+            letter-spacing: -0.3px;
+            color: #1d3b1a;
+            margin: 0 0 0.25rem 0;
+        }
+        .logo-wrapper {
+            display: flex;
+            justify-content: center;
+            margin: 0.75rem 0 1.5rem 0;
+        }
+        img {
+            border-radius: 12px;
+        }
+        .list-section {
+            margin: 1.8rem 0 1.2rem 0;
+        }
+        .list-section h2 {
+            font-weight: 500;
+            font-size: 1.3rem;
+            color: #2a4d26;
+            border-bottom: 2px solid #dce8d6;
+            padding-bottom: 0.25rem;
+            margin-top: 1.8rem;
+        }
+        /* ---- equipment list with images ---- */
+        .equipment-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+            margin-top: 0.5rem;
+        }
+        .equipment-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 0.4rem 0.6rem 0.4rem 0.2rem;
+            border-bottom: 1px solid #edf3ea;
+        }
+        .equipment-item .thumb {
+            flex-shrink: 0;
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 10px;
+            background: #eef4ea;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+        .equipment-item .label {
+            font-weight: 500;
+            font-size: 1.05rem;
+            color: #1f3a1c;
+        }
+        /* nested brands inside tractor row */
+        .brand-nest {
+            margin-left: 0.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.8rem 1.8rem;
+            padding: 0.2rem 0 0.2rem 1rem;
+        }
+        .brand-nest span {
+            background: #f1f7ee;
+            padding: 0.15rem 1rem 0.15rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: #1f3a1c;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .brand-nest img {
+            width: 28px;
+            height: 28px;
+            border-radius: 30px;
+            object-fit: cover;
+            background: #dde8d6;
+        }
+        .tractor-row .brand-nest {
+            margin-left: 0;
+            padding-left: 0.5rem;
+        }
+        .equipment-item .spacer {
+            flex: 1;
+        }
+        /* services list */
+        .services-list {
+            padding-left: 1.8rem;
+            line-height: 1.8;
+        }
+        .services-list li {
+            margin-bottom: 0.2rem;
+        }
+        .tractor-image {
+            margin-top: 2rem;
+            display: flex;
+            justify-content: center;
+        }
+        .tractor-image img {
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+        }
+        hr {
+            border: none;
+            border-top: 2px dashed #d0dfc8;
+            margin: 1.8rem 0 0.2rem 0;
+        }
+        .footnote {
+            font-size: 0.8rem; 
+            color: #6d7a68; 
+            text-align: center; 
+            margin-top: 0.5rem;
+        }
+        /* small screens */
+        @media (max-width: 600px) {
+            .page { padding: 1.5rem; }
+            .equipment-item { flex-wrap: wrap; }
+            .brand-nest { padding-left: 0.2rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <!-- main heading (centered) -->
+    <h1>Wakulima Farm Tools Ltd.</h1>
+
+    <!-- company logo (farm_logo.png) -->
+    <div class="logo-wrapper">
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStYAkGu1iTcqtJcxUTPGp3edaM9oREB2CdhOAN9jpXxA&s=10
+             alt="Wakulima Farm Tools Logo" 
+             width="150" 
+             height="150">
+    </div>
+
+    <!-- farm equipment list with images (ordered list but displayed as styled items) -->
+    <div class="list-section">
+        <h2>Farm Equipment</h2>
+        <div class="equipment-grid">
+            <!-- Tractor (with nested brands) -->
+            <div class="equipment-item tractor-row">
+                <img class="thumb" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLlbIoeVrsHMBQqsLlTDwpoD1S2MToPa7Alyhun49H_Q&s=10 alt="Tractor">
+                <span class="label">1. Tractor</span>
+                <div class="brand-nest">
+                    <span><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrqkNN42jkg20Yz1cfpuBa1FhBaCwLKlM4qckTD06d6Q&s=10 alt="Massey Ferguson"> Massey Ferguson</span>
+                    <span><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjs0pH37B-kD_doFjkk-q7ejH4ABO7lGYKh_Watg4yVg&s=10 alt="John Deere"> John Deere</span>
+                    <span><img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh27PNzKo4J62Si-lSUuiAbp3cVYMR8eT9Dy-Q-dUM4A&s=10 alt="New Holland"> New Holland</span>
+                </div>
+            </div>
+            <!-- Plough -->
+            <div class="equipment-item">
+                <img class="thumb" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNZt0ukhrqYoFasDOxCyfq0hmKFV2IkbcoUKM2fZ49XA&s=10 alt="Plough">
+                <span class="label">2. Plough</span>
+            </div>
+            <!-- Harrow -->
+            <div class="equipment-item">
+                <img class="thumb" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWhd3fuwXW3nZoHxK_OvTHIMrfTdobLOi-xfGlS4e5A&s=10 alt="Harrow">
+                <span class="label">3. Harrow</span>
+            </div>
+            <!-- Water Pump -->
+            <div class="equipment-item">
+                <img class="thumb" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy7d_TOwkZN9jNkJvr5p4gsn2dtb3r0TVmm4rCPZLcow&s=10 alt="Water Pump">
+                <span class="label">4. Water Pump</span>
+            </div>
+            <!-- Wheelbarrow -->
+            <div class="equipment-item">
+                <img class="thumb" src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsLJqPraeMgiRJfCB8vEMKIZnyvhGfPnh5j4HGjldBeg&s=10 alt="Wheelbarrow">
+                <span class="label">5. Wheelbarrow</span>
+            </div>
+        </div>
+        <!-- hidden ordered list for semantic structure (screen readers) -->
+        <ol style="display: none;">
+            <li>Tractor</li>
+            <li>Plough</li>
+            <li>Harrow</li>
+            <li>Water Pump</li>
+            <li>Wheelbarrow</li>
+        </ol>
+    </div>
+
+    <!-- services offered (unordered list) -->
+    <div class="list-section">
+        <h2>Services</h2>
+        <ul class="services-list">
+            <li>Equipment Repair</li>
+            <li>Equipment Hire</li>
+            <li>Farm Consultation</li>
+            <li>Spare Parts Supply</li>
+        </ul>
+    </div>
+
+    <!-- tractor image (tractor.jpg) below the lists -->
+    <div class="tractor-image">
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiYPeRMTiOaS5Z4IKcI7JoSEHBqtqoxoaMVLaQo5gqDg&s=10
+             alt="Farm Tractor" 
+             width="400" 
+             height="250">
+    </div>
+    <hr>
+</body>
+</html>
